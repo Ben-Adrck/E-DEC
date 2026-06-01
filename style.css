@@ -1,0 +1,218 @@
+:root {
+    --primary-blue: #00004d;
+    --accent-cyan: #00d4ff;
+    --text-dark: #111827;
+    --text-muted: #6b7280;
+    --bg-light: #f9fafb;
+    --border-color: #e5e7eb;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* NAVBAR */
+.navbar {
+    padding: 1rem 0;
+}
+.logo-circle {
+    width: 36px;
+    height: 36px;
+    background: var(--primary-blue);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-weight: 800;
+}
+.btn-login {
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+.btn-login:hover {
+    background: #000066;
+    transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+.hero-section {
+    background-color: #ffffff;
+}
+.badge-new {
+    display: inline-block;
+    background: #f3f4f6;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    letter-spacing: 0.5px;
+}
+.hero-title {
+    font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    letter-spacing: -2px;
+    line-height: 1.1;
+    max-width: 900px;
+}
+.hero-subtitle {
+    color: var(--text-muted);
+    font-size: 1.2rem;
+    max-width: 600px;
+}
+.btn-primary-custom {
+    background: var(--primary-blue);
+    color: white;
+    border-radius: 12px;
+    font-weight: 700;
+    border: none;
+    transition: 0.3s;
+}
+.btn-outline-custom {
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+/* SERVICE CARDS */
+.bg-light-gray { background-color: var(--bg-light); }
+.service-card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 30px;
+    height: 100%;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex;
+    flex-direction: column;
+}
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    border-color: var(--primary-blue);
+}
+.service-icon {
+    width: 48px;
+    height: 48px;
+    background: #f3f4f6;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+    color: var(--primary-blue);
+    transition: 0.3s;
+}
+.service-card:hover .service-icon {
+    background: var(--primary-blue);
+    color: white;
+}
+.service-name { font-weight: 700; font-size: 1.1rem; margin-bottom: 10px; }
+.service-desc { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; flex-grow: 1; }
+.service-footer {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    opacity: 0;
+    transition: 0.3s;
+}
+.service-card:hover .service-footer { opacity: 1; }
+
+/* IMPACT CARDS */
+.impact-card {
+    background: white;
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+}
+.impact-val { font-size: 2.2rem; font-weight: 800; letter-spacing: -1px; }
+.impact-label { font-size: 0.7rem; font-weight: 700; opacity: 0.5; margin-top: 5px; }
+
+/* MODAL */
+.shadow-2xl { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15); }
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-blue);
+    box-shadow: none;
+}
+
+/* AUTH MODAL SPECIFIC STYLE */
+.auth-tabs .nav-link {
+    color: var(--text-muted);
+    border: none;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.auth-tabs .nav-link.active {
+    color: var(--primary-blue) !important;
+    background: transparent;
+    border-bottom: 3px solid var(--primary-blue);
+}
+
+.auth-tabs .nav-link:hover:not(.active) {
+    background: rgba(0, 0, 77, 0.05);
+}
+
+.fw-800 { font-weight: 800; }
+
+.x-small { font-size: 0.75rem; }
+
+/* Amélioration des inputs au focus */
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 4px rgba(0, 0, 77, 0.1);
+}
+
+/* Ombre portée type SaaS */
+.shadow-2xl {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.rounded-4 { border-radius: 1.5rem !important; }
+
+/* CODE DEMANDE */
+
+ .app-container { background-color: #fafbfc; min-height: 100vh; }
+        .step-indicator { display: flex; justify-content: space-between; margin-bottom: 3rem; position: relative; }
+        .step-item { flex: 1; text-align: center; position: relative; z-index: 1; }
+        .step-number { 
+            width: 35px; height: 35px; background: white; border: 2px solid #e2e8f0; 
+            border-radius: 50%; display: flex; align-items: center; justify-content: center; 
+            margin: 0 auto 10px; font-weight: 700; font-size: 0.9rem; transition: 0.3s;
+        }
+        .step-item.active .step-number { background: var(--primary-blue); color: white; border-color: var(--primary-blue); }
+        .step-item.completed .step-number { background: #10b981; color: white; border-color: #10b981; }
+        .step-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); }
+        
+        .form-card { background: white; border: 1px solid #e2e8f0; border-radius: 24px; padding: 2.5rem; min-height: 400px; }
+        .form-control { padding: 0.75rem 1rem; border-radius: 10px; }
+        .form-control:focus { border-color: var(--dec-cyan); box-shadow: none; }
+        
+        /* Design des Previews */
+        .preview-pane { border: 2px dashed #cbd5e1; border-radius: 15px; padding: 20px; background: #f8fafc; display: none; margin-top: 20px; position: relative; overflow: hidden;}
+        .watermark { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-30deg); font-size: 3rem; color: rgba(0,0,0,0.05); font-weight: 900; pointer-events: none; }
+        
+        .selection-card { cursor: pointer; transition: 0.3s; border-radius: 15px; }
+        .selection-card:hover { border-color: var(--primary-blue) !important; background: #f0f7ff; }
+        .selection-card.selected { border-color: var(--primary-blue) !important; background: #f0f7ff; box-shadow: 0 0 0 2px var(--primary-blue); }
+        
+        .btn-primary-custom { background: var(--primary-blue); color: white; border: none; border-radius: 10px; }
+        .btn-primary-custom:hover { background: #000066; color: white; }
+
+        /* Loader */
+        #payment-loader { display: none; text-align: center; padding: 30px; }
